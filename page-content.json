@@ -1,0 +1,675 @@
+[
+  {
+    "section_index": 0,
+    "tag": "div",
+    "class": "clearfix stricky slideIn animated",
+    "id": "header2",
+    "headings": [],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/logo2.png"
+    ]
+  },
+  {
+    "section_index": 2,
+    "tag": "div",
+    "class": "nav-holder pull-right",
+    "id": null,
+    "headings": [],
+    "content": [],
+    "images": []
+  },
+  {
+    "section_index": 4,
+    "tag": "div",
+    "class": "nav-footer",
+    "id": null,
+    "headings": [],
+    "content": [],
+    "images": []
+  },
+  {
+    "section_index": 7,
+    "tag": "section",
+    "class": "featured-services about-page",
+    "id": null,
+    "headings": [
+      "WHO WE ARE"
+    ],
+    "content": [
+      "Track Components Ltd. is an ISO 9001:2008 certified organization established in December 2002 under the visionary leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok. Since its inception, Track has grown into a trusted name in the auto-components manufacturing sector, with a strong presence across India through its 7 advanced manufacturing units. Driven by innovation and precision engineering, Track is committed to supporting the evolving needs of the automotive industry."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 8,
+    "tag": "div",
+    "class": "thm-container",
+    "id": null,
+    "headings": [
+      "WHO WE ARE"
+    ],
+    "content": [
+      "Track Components Ltd. is an ISO 9001:2008 certified organization established in December 2002 under the visionary leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok. Since its inception, Track has grown into a trusted name in the auto-components manufacturing sector, with a strong presence across India through its 7 advanced manufacturing units. Driven by innovation and precision engineering, Track is committed to supporting the evolving needs of the automotive industry."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 9,
+    "tag": "div",
+    "class": "sec-title",
+    "id": null,
+    "headings": [
+      "WHO WE ARE"
+    ],
+    "content": [
+      "Track Components Ltd. is an ISO 9001:2008 certified organization established in December 2002 under the visionary leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok. Since its inception, Track has grown into a trusted name in the auto-components manufacturing sector, with a strong presence across India through its 7 advanced manufacturing units. Driven by innovation and precision engineering, Track is committed to supporting the evolving needs of the automotive industry."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 10,
+    "tag": "section",
+    "class": "faq-section sec-padding",
+    "id": null,
+    "headings": [
+      "COMPANY HISTORY",
+      "Company Milestones",
+      "OUR POLICY",
+      "OUR INFRASTRUCTURE",
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility",
+      "AWARDS & APPRECIATIONS"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png",
+      "https://www.trackcomponentsltd.com/images/policy/Quality.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TPM.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/SHINE.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/EOHS.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TRACK.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png",
+      "https://www.trackcomponentsltd.com/images/awards/award1.png"
+    ]
+  },
+  {
+    "section_index": 11,
+    "tag": "div",
+    "class": "thm-container",
+    "id": null,
+    "headings": [
+      "COMPANY HISTORY",
+      "Company Milestones",
+      "OUR POLICY",
+      "OUR INFRASTRUCTURE",
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility",
+      "AWARDS & APPRECIATIONS"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png",
+      "https://www.trackcomponentsltd.com/images/policy/Quality.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TPM.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/SHINE.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/EOHS.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TRACK.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png",
+      "https://www.trackcomponentsltd.com/images/awards/award1.png"
+    ]
+  },
+  {
+    "section_index": 12,
+    "tag": "div",
+    "class": "row",
+    "id": null,
+    "headings": [
+      "COMPANY HISTORY",
+      "Company Milestones",
+      "OUR POLICY",
+      "OUR INFRASTRUCTURE",
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility",
+      "AWARDS & APPRECIATIONS"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png",
+      "https://www.trackcomponentsltd.com/images/policy/Quality.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TPM.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/SHINE.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/EOHS.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TRACK.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png",
+      "https://www.trackcomponentsltd.com/images/awards/award1.png"
+    ]
+  },
+  {
+    "section_index": 13,
+    "tag": "div",
+    "class": "col-lg-12 col-md-12",
+    "id": null,
+    "headings": [
+      "COMPANY HISTORY",
+      "Company Milestones",
+      "OUR POLICY",
+      "OUR INFRASTRUCTURE",
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility",
+      "AWARDS & APPRECIATIONS"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png",
+      "https://www.trackcomponentsltd.com/images/policy/Quality.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TPM.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/SHINE.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/EOHS.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TRACK.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png",
+      "https://www.trackcomponentsltd.com/images/awards/award1.png"
+    ]
+  },
+  {
+    "section_index": 14,
+    "tag": "div",
+    "class": "accrodion-grp faq-accrodion",
+    "id": null,
+    "headings": [
+      "COMPANY HISTORY",
+      "Company Milestones",
+      "OUR POLICY",
+      "OUR INFRASTRUCTURE",
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility",
+      "AWARDS & APPRECIATIONS"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png",
+      "https://www.trackcomponentsltd.com/images/policy/Quality.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TPM.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/SHINE.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/EOHS.jpg",
+      "https://www.trackcomponentsltd.com/images/policy/TRACK.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png",
+      "https://www.trackcomponentsltd.com/images/awards/award1.png"
+    ]
+  },
+  {
+    "section_index": 17,
+    "tag": "div",
+    "class": "accrodion-content text-justify",
+    "id": null,
+    "headings": [
+      "Company Milestones"
+    ],
+    "content": [
+      "Track Components Ltd. is an TS-16949:2009 certified company established in December 2002\n\t\t\t\t\t\t\t\tunder the leadership of Mr. Rattan Kapur and Mr. Sandeep Chandhok.",
+      "Track Components Ltd is a true Manufacturing Partner for Press Parts, Sheet Metal Parts,\n\t\t\t\t\t\t\t\tCross Car Beams and complex welded assemblies. The company can be relied upon for\n\t\t\t\t\t\t\t\thigh volume automotive parts."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png"
+    ]
+  },
+  {
+    "section_index": 18,
+    "tag": "div",
+    "class": "carousel-wrapper",
+    "id": null,
+    "headings": [],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/awards/milestone1.png",
+      "https://www.trackcomponentsltd.com/images/awards/milestone2.png"
+    ]
+  },
+  {
+    "section_index": 27,
+    "tag": "div",
+    "class": "accrodion-content text-justify",
+    "id": null,
+    "headings": [
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility"
+    ],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png"
+    ]
+  },
+  {
+    "section_index": 28,
+    "tag": "div",
+    "class": "infra-div",
+    "id": null,
+    "headings": [
+      "Bending Machine",
+      "Press Machine 1000T",
+      "Spot Welding",
+      "MIG Welding",
+      "Roll Forming Machine",
+      "Pipe Bending Machine",
+      "Projection Welding",
+      "Stretch Bending",
+      "Automated Electronic Inspection Gauge",
+      "Automated Vision Camera Inspection",
+      "Inspection Facility"
+    ],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/machines/Machine1.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/Machine2.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/spot.png",
+      "https://www.trackcomponentsltd.com/images/machines/Machine4.jpg",
+      "https://www.trackcomponentsltd.com/images/machines/rfm.png",
+      "https://www.trackcomponentsltd.com/images/machines/pipebending.png",
+      "https://www.trackcomponentsltd.com/images/machines/ProjectionWelding.png",
+      "https://www.trackcomponentsltd.com/images/machines/strechbending.png",
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png",
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png",
+      "https://www.trackcomponentsltd.com/images/machines/inspection.png"
+    ]
+  },
+  {
+    "section_index": 37,
+    "tag": "div",
+    "class": "machine-div",
+    "id": null,
+    "headings": [
+      "Automated Electronic Inspection Gauge"
+    ],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/machines/AEIG.png"
+    ]
+  },
+  {
+    "section_index": 38,
+    "tag": "div",
+    "class": "machine-div",
+    "id": null,
+    "headings": [
+      "Automated Vision Camera Inspection"
+    ],
+    "content": [],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/machines/AVCI.png"
+    ]
+  },
+  {
+    "section_index": 92,
+    "tag": "section",
+    "class": "footer-top",
+    "id": null,
+    "headings": [
+      "MANUFACTURING AND ASSEMBLY"
+    ],
+    "content": [
+      "Contact us now to get best in services for all your\nautomobile and manufacturing needs."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 93,
+    "tag": "div",
+    "class": "thm-container",
+    "id": null,
+    "headings": [
+      "MANUFACTURING AND ASSEMBLY"
+    ],
+    "content": [
+      "Contact us now to get best in services for all your\nautomobile and manufacturing needs."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 94,
+    "tag": "div",
+    "class": "row",
+    "id": null,
+    "headings": [
+      "MANUFACTURING AND ASSEMBLY"
+    ],
+    "content": [
+      "Contact us now to get best in services for all your\nautomobile and manufacturing needs."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 95,
+    "tag": "div",
+    "class": "col-md-12",
+    "id": null,
+    "headings": [
+      "MANUFACTURING AND ASSEMBLY"
+    ],
+    "content": [
+      "Contact us now to get best in services for all your\nautomobile and manufacturing needs."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 96,
+    "tag": "div",
+    "class": "col-md-6",
+    "id": null,
+    "headings": [
+      "MANUFACTURING AND ASSEMBLY"
+    ],
+    "content": [
+      "Contact us now to get best in services for all your\nautomobile and manufacturing needs."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 98,
+    "tag": "div",
+    "class": "sec-padding",
+    "id": "footer",
+    "headings": [
+      "OUR SERVICES",
+      "QUICK LINKS",
+      "QUICK CONTACT"
+    ],
+    "content": [
+      "Track Components Ltd. is a leading automotive component manufacturer established in 2002, committed to quality, innovation, and excellence.",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501"
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/footer-logo.png"
+    ]
+  },
+  {
+    "section_index": 99,
+    "tag": "div",
+    "class": "thm-container",
+    "id": null,
+    "headings": [
+      "OUR SERVICES",
+      "QUICK LINKS",
+      "QUICK CONTACT"
+    ],
+    "content": [
+      "Track Components Ltd. is a leading automotive component manufacturer established in 2002, committed to quality, innovation, and excellence.",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501"
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/footer-logo.png"
+    ]
+  },
+  {
+    "section_index": 100,
+    "tag": "div",
+    "class": "row",
+    "id": null,
+    "headings": [
+      "OUR SERVICES",
+      "QUICK LINKS",
+      "QUICK CONTACT"
+    ],
+    "content": [
+      "Track Components Ltd. is a leading automotive component manufacturer established in 2002, committed to quality, innovation, and excellence.",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501"
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/footer-logo.png"
+    ]
+  },
+  {
+    "section_index": 101,
+    "tag": "div",
+    "class": "col-md-3 col-sm-6 footer-widget",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Track Components Ltd. is a leading automotive component manufacturer established in 2002, committed to quality, innovation, and excellence."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/footer-logo.png"
+    ]
+  },
+  {
+    "section_index": 102,
+    "tag": "div",
+    "class": "about-widget",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Track Components Ltd. is a leading automotive component manufacturer established in 2002, committed to quality, innovation, and excellence."
+    ],
+    "images": [
+      "https://www.trackcomponentsltd.com/images/footer-logo.png"
+    ]
+  },
+  {
+    "section_index": 103,
+    "tag": "div",
+    "class": "col-md-3 col-sm-6 footer-widget",
+    "id": null,
+    "headings": [
+      "OUR SERVICES"
+    ],
+    "content": [],
+    "images": []
+  },
+  {
+    "section_index": 104,
+    "tag": "div",
+    "class": "pl-30",
+    "id": null,
+    "headings": [
+      "OUR SERVICES"
+    ],
+    "content": [],
+    "images": []
+  },
+  {
+    "section_index": 106,
+    "tag": "div",
+    "class": "col-md-2 col-sm-6 footer-widget",
+    "id": null,
+    "headings": [
+      "QUICK LINKS"
+    ],
+    "content": [],
+    "images": []
+  },
+  {
+    "section_index": 108,
+    "tag": "div",
+    "class": "col-md-4 col-sm-6 footer-widget",
+    "id": null,
+    "headings": [
+      "QUICK CONTACT"
+    ],
+    "content": [
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501",
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501"
+    ],
+    "images": []
+  },
+  {
+    "section_index": 111,
+    "tag": "div",
+    "class": "text-box",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Track Components Ltd.\nA1/4, Phase IV, M&M Vendor Park, Chakan MIDC, Chakan, Pune, Maharashtra 410501"
+    ],
+    "images": []
+  },
+  {
+    "section_index": 114,
+    "tag": "section",
+    "class": "bottom-bar",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Copyright © Track Components 2016. All rights reserved."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 115,
+    "tag": "div",
+    "class": "thm-container clearfix",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Copyright © Track Components 2016. All rights reserved."
+    ],
+    "images": []
+  },
+  {
+    "section_index": 116,
+    "tag": "div",
+    "class": "pull-left",
+    "id": null,
+    "headings": [],
+    "content": [
+      "Copyright © Track Components 2016. All rights reserved."
+    ],
+    "images": []
+  }
+]
